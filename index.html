@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="loader">
+        <div class="loading"></div>
+         <div class="loading"></div>
+          <div class="loading"></div>
+    </div>
+    <div class="progress-bar">
+        
+    </div>
+    <section class="quiz-section">
+        <div class="container">
+            <div class="quiz-container">
+                <h1>Choose your choice?</h1>
+                <div class="extra-details">
+                    <div class="count">
+                        <span class="current-question">1</span>/
+                        <span class="total-question">5</span>
+                    </div>
+                    <div class="correctanswercount correctstyle">0</div>
+                </div>
+                <div class="quiz">
+                    <h1 class="questiontitle">Question?</h1>
+                    <div class="choices">
+                        <div class="choice-container">
+                            <input type="radio" id="choice1" name="choice" value="ch1">
+                            <label for="choice1">Ch1</label>
+                        </div>
+                        <div class="choice-container">
+                            <input type="radio" id="choice2" name="choice" value="ch2">
+                            <label for="choice2">Ch2</label>
+                        </div>
+                        <div class="choice-container choice3">
+                            <input type="radio" id="choice3" name="choice" value="ch3">
+                            <label for="choice3">Ch3</label>
+                        </div>
+                        <div class="choice-container  choice4">
+                            <input type="radio" id="choice4" name="choice" value="ch3">
+                            <label for="choice4">Ch4</label>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            <section class="final">
+                <div class="finaldiv">
+                    Correct: <span class="totalcorrect">0</span>
+                </div>
+                <div class="finaldiv restart">
+                    Restart
+                </div>
+             </section>
+        </div>
+    </section>
+
+    
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
